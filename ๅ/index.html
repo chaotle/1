@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landing - ตัวอย่าง</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <h1 class="logo">YourBrand</h1>
+      <nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>เพิ่มยอดขายด้วยบริการของคุณ</h2>
+        <p>ข้อความสั้น ๆ ที่บอกประโยชน์หลักของสินค้า/บริการ</p>
+        <a class="btn" href="#contact">เริ่มเลย</a>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <div class="card">Feature 1</div>
+      <div class="card">Feature 2</div>
+      <div class="card">Feature 3</div>
+    </section>
+
+    <section id="pricing" class="container pricing">
+      <div class="plan">Basic</div>
+      <div class="plan">Pro</div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>ติดต่อเรา</h3>
+      <form id="contactForm">
+        <input type="text" name="name" id="name" placeholder="ชื่อ" required />
+        <input type="email" name="email" id="email" placeholder="อีเมล" required />
+        <textarea name="message" id="message" placeholder="ข้อความ" required></textarea>
+        <button type="submit">ส่งข้อความ</button>
+        <p id="formMsg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container">© YourBrand</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
